@@ -462,7 +462,7 @@
 2	ni	ní	PART	_	Polarity=Neg	3	advmod	_	SpaceAfter=No
 3	gessam	guidid	VERB	_	Mood=Sub|Number=Plur|Person=1|Tense=Pres|Voice=Act	0	root	_	SpaceAfter=No
 4	ni	ni	PRON	_	Number=Plur|Person=1|PronType=Emp	3	amod	_	_
-5	níi	ní	PRON	_	PronType=Ind	3	obj	_	_
+5	níi	ní	PRON	_	Case=Acc|Number=Sing|PronType=Ind	3	obj	_	_
 6	bes	is	AUX	_	Mood=Sub|Number=Sing|Person=3|Polarity=Pos|PronType=Rel|Tense=Pres|VerbType=Cop	7	nsubj	_	SpaceAfter=No
 7	chotarsne	cotarsnae	ADJ	_	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	5	acl:relcl	_	_
 8	di	do	ADP	_	AdpType=Prep|Definite=Ind	10	case	_	SpaceAfter=No
